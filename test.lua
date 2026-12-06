@@ -8,5 +8,6 @@ local function write(line, text, color)
     monitor.write(text)
     if monitor.isColor() then monitor.setTextColor(colors.white) end
 end
-
-write(1, "Foobar")
+while true do
+    write(1, "Foobar")
+end
